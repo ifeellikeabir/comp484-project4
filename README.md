@@ -6,7 +6,9 @@
 ## Live Website
 
 [Launch Project 4](https://ifeellikeabir.github.io/comp484-project4/)
+## Submission Document
 
+[Download Project 4 Report](Project4_Submission_Draft.docx)
 ## Project Description
 
 Project 4 builds upon the Giga Pet application by using Chrome DevTools to analyze network requests, mobile responsiveness, website performance, and optimization opportunities.
