@@ -277,6 +277,8 @@ button:active {
       <button id="exercise">Exercise</button>
       <button id="sleep">Sleep</button>
     </div>
+    <button id="load-data">Load data</button>
+<p id="data-output"></p>
   </section>
 </main>
 
@@ -397,6 +399,18 @@ $("#happyFace").show();
   });
 
   updatePet();
+});
+// Fetch JSON data when button is clicked
+document.getElementById("load-data").addEventListener("click", function() {
+    fetch("data.json")
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("data-output").textContent = data.message;
+            console.log("JSON data loaded:", data);
+        })
+        .catch(error => {
+            console.error("Error loading JSON:", error);
+        });
 });
 </script>
 </body>
