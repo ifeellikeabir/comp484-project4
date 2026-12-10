@@ -151,11 +151,58 @@ button:active {
 #sleep { background: #8970b7; }
 
 @media (max-width: 480px) {
-  .container { padding: 12px; margin: 12px auto; }
-  .pet-card { padding: 15px; }
-  h1 { font-size: 32px; }
-  .stage { height: 300px; }
-  #monkey { width: 250px; }
+  .container {
+    width: 100%;
+    padding: 10px;
+    margin: 10px auto;
+  }
+
+  .pet-card {
+    padding: 15px;
+    border-radius: 25px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .stage {
+    height: 250px;
+  }
+
+  #monkey {
+    width: 220px;
+    max-width: 100%;
+  }
+
+  .stat-row {
+    font-size: 15px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .stat-row strong {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .pet-message {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  #action-message {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
 }
 </style>
 </head>
